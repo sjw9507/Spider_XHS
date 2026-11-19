@@ -4,7 +4,7 @@ set -e
 REGISTRY=registry.cn-shanghai.aliyuncs.com
 NAMESPACE=yanfang
 IMAGE=spider-xhs
-TAG=1.0.0
+TAG=1.0.1
 
 FULL_IMAGE=$REGISTRY/$NAMESPACE/$IMAGE:$TAG
 
