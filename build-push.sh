@@ -9,7 +9,7 @@ TAG=1.0.1
 FULL_IMAGE=$REGISTRY/$NAMESPACE/$IMAGE:$TAG
 
 echo ">>> Building $IMAGE:$TAG ..."
-docker build -t $IMAGE:$TAG .
+docker build --provenance=false --sbom=false -t $IMAGE:$TAG .
 
 echo ">>> Tagging -> $FULL_IMAGE"
 docker tag $IMAGE:$TAG $FULL_IMAGE
